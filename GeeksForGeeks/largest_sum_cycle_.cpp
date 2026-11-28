@@ -1,5 +1,5 @@
 // Largest Sum Cycle [Medium]
 // https://www.geeksforgeeks.org/problems/largest-sum-cycle-/
 
-            while(cur!=-1)
+            if(cur!=-1 && id[c
 
